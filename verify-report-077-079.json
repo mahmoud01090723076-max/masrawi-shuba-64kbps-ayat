@@ -1,0 +1,3668 @@
+{
+ "pages": [
+  580,
+  581,
+  582,
+  583,
+  584
+ ],
+ "total_master_s": 900.023,
+ "page_csv_sum": 899.25,
+ "sum_page_actual_s": 900.024,
+ "files_total": 145,
+ "surahs": [
+  {
+   "surah": "076",
+   "ayahs": 6,
+   "files": 6,
+   "files_expected": 7,
+   "t0": 0.0,
+   "t1": 79.135,
+   "dur_master_span": 79.135,
+   "dur_sum_segments": 79.136,
+   "dur_sum_decoded": 79.135,
+   "dur_sum_container": 79.136,
+   "gap_vs_next": 0.0,
+   "lufs_min": -19.0,
+   "lufs_max": -18.98,
+   "tp_max": -9.0,
+   "clip_total": 0,
+   "zero_byte": 0,
+   "recall_min": 0.857,
+   "cut_leak": [],
+   "asr_defect": [],
+   "fail": []
+  },
+  {
+   "surah": "077",
+   "ayahs": 50,
+   "files": 51,
+   "files_expected": 51,
+   "t0": 79.135,
+   "t1": 381.523,
+   "dur_master_span": 302.388,
+   "dur_sum_segments": 302.389,
+   "dur_sum_decoded": 302.389,
+   "dur_sum_container": 302.391,
+   "gap_vs_next": 0.0,
+   "lufs_min": -19.03,
+   "lufs_max": -18.96,
+   "tp_max": -7.52,
+   "clip_total": 0,
+   "zero_byte": 0,
+   "recall_min": 0.333,
+   "cut_leak": [],
+   "asr_defect": [
+    "077006",
+    "077011",
+    "077024"
+   ],
+   "fail": [
+    "077006",
+    "077011",
+    "077024"
+   ]
+  },
+  {
+   "surah": "078",
+   "ayahs": 40,
+   "files": 41,
+   "files_expected": 41,
+   "t0": 381.523,
+   "t1": 644.351,
+   "dur_master_span": 262.828,
+   "dur_sum_segments": 262.829,
+   "dur_sum_decoded": 262.833,
+   "dur_sum_container": 262.834,
+   "gap_vs_next": 0.0,
+   "lufs_min": -19.03,
+   "lufs_max": -18.97,
+   "tp_max": -7.84,
+   "clip_total": 0,
+   "zero_byte": 0,
+   "recall_min": 0.5,
+   "cut_leak": [],
+   "asr_defect": [
+    "078001",
+    "078003"
+   ],
+   "fail": [
+    "078001",
+    "078003"
+   ]
+  },
+  {
+   "surah": "079",
+   "ayahs": 46,
+   "files": 47,
+   "files_expected": 47,
+   "t0": 644.351,
+   "t1": 900.023,
+   "dur_master_span": 255.672,
+   "dur_sum_segments": 255.671,
+   "dur_sum_decoded": 255.679,
+   "dur_sum_container": 255.678,
+   "gap_vs_next": null,
+   "lufs_min": -19.03,
+   "lufs_max": -18.96,
+   "tp_max": -7.49,
+   "clip_total": 0,
+   "zero_byte": 0,
+   "recall_min": 0.333,
+   "cut_leak": [],
+   "asr_defect": [
+    "079011",
+    "079018",
+    "079037"
+   ],
+   "fail": [
+    "079011",
+    "079018",
+    "079037"
+   ]
+  }
+ ],
+ "repairs": [],
+ "gaps": [],
+ "istiaadha_files": [],
+ "sadaq_allah_files": [],
+ "tight_boundaries": [
+  {
+   "cut": 35.92,
+   "before": "076028",
+   "at": "076029",
+   "pause": -0.01
+  },
+  {
+   "cut": 49.313,
+   "before": "076029",
+   "at": "076030",
+   "pause": -0.01
+  },
+  {
+   "cut": 83.949,
+   "before": "077000",
+   "at": "077001",
+   "pause": -0.01
+  },
+  {
+   "cut": 87.556,
+   "before": "077001",
+   "at": "077002",
+   "pause": -0.01
+  },
+  {
+   "cut": 94.955,
+   "before": "077003",
+   "at": "077004",
+   "pause": -0.01
+  },
+  {
+   "cut": 101.714,
+   "before": "077005",
+   "at": "077006",
+   "pause": 0.08
+  },
+  {
+   "cut": 104.897,
+   "before": "077006",
+   "at": "077007",
+   "pause": -0.01
+  },
+  {
+   "cut": 114.071,
+   "before": "077008",
+   "at": "077009",
+   "pause": -0.01
+  },
+  {
+   "cut": 118.561,
+   "before": "077009",
+   "at": "077010",
+   "pause": -0.01
+  },
+  {
+   "cut": 125.275,
+   "before": "077011",
+   "at": "077012",
+   "pause": -0.01
+  },
+  {
+   "cut": 132.683,
+   "before": "077013",
+   "at": "077014",
+   "pause": -0.01
+  },
+  {
+   "cut": 149.405,
+   "before": "077016",
+   "at": "077017",
+   "pause": -0.01
+  },
+  {
+   "cut": 155.292,
+   "before": "077017",
+   "at": "077018",
+   "pause": -0.01
+  },
+  {
+   "cut": 194.134,
+   "before": "077023",
+   "at": "077024",
+   "pause": -0.01
+  },
+  {
+   "cut": 200.714,
+   "before": "077024",
+   "at": "077025",
+   "pause": -0.01
+  },
+  {
+   "cut": 205.014,
+   "before": "077025",
+   "at": "077026",
+   "pause": -0.01
+  },
+  {
+   "cut": 209.888,
+   "before": "077026",
+   "at": "077027",
+   "pause": 0.04
+  },
+  {
+   "cut": 223.377,
+   "before": "077027",
+   "at": "077028",
+   "pause": -0.01
+  },
+  {
+   "cut": 229.219,
+   "before": "077028",
+   "at": "077029",
+   "pause": -0.01
+  },
+  {
+   "cut": 238.678,
+   "before": "077029",
+   "at": "077030",
+   "pause": -0.01
+  },
+  {
+   "cut": 245.951,
+   "before": "077030",
+   "at": "077031",
+   "pause": -0.01
+  },
+  {
+   "cut": 251.289,
+   "before": "077031",
+   "at": "077032",
+   "pause": -0.01
+  },
+  {
+   "cut": 257.41,
+   "before": "077032",
+   "at": "077033",
+   "pause": -0.01
+  },
+  {
+   "cut": 262.907,
+   "before": "077033",
+   "at": "077034",
+   "pause": -0.01
+  },
+  {
+   "cut": 269.617,
+   "before": "077034",
+   "at": "077035",
+   "pause": -0.01
+  },
+  {
+   "cut": 280.707,
+   "before": "077036",
+   "at": "077037",
+   "pause": -0.01
+  },
+  {
+   "cut": 286.933,
+   "before": "077037",
+   "at": "077038",
+   "pause": -0.01
+  },
+  {
+   "cut": 294.526,
+   "before": "077038",
+   "at": "077039",
+   "pause": -0.01
+  },
+  {
+   "cut": 301.185,
+   "before": "077039",
+   "at": "077040",
+   "pause": -0.01
+  },
+  {
+   "cut": 308.15,
+   "before": "077040",
+   "at": "077041",
+   "pause": -0.01
+  },
+  {
+   "cut": 315.737,
+   "before": "077041",
+   "at": "077042",
+   "pause": -0.01
+  },
+  {
+   "cut": 321.878,
+   "before": "077042",
+   "at": "077043",
+   "pause": -0.01
+  },
+  {
+   "cut": 331.537,
+   "before": "077043",
+   "at": "077044",
+   "pause": -0.01
+  },
+  {
+   "cut": 337.453,
+   "before": "077044",
+   "at": "077045",
+   "pause": -0.01
+  },
+  {
+   "cut": 344.203,
+   "before": "077045",
+   "at": "077046",
+   "pause": -0.01
+  },
+  {
+   "cut": 352.923,
+   "before": "077046",
+   "at": "077047",
+   "pause": -0.01
+  },
+  {
+   "cut": 359.503,
+   "before": "077047",
+   "at": "077048",
+   "pause": -0.01
+  },
+  {
+   "cut": 366.143,
+   "before": "077048",
+   "at": "077049",
+   "pause": -0.01
+  },
+  {
+   "cut": 373.177,
+   "before": "077049",
+   "at": "077050",
+   "pause": -0.01
+  },
+  {
+   "cut": 387.689,
+   "before": "078000",
+   "at": "078001",
+   "pause": -0.01
+  },
+  {
+   "cut": 393.516,
+   "before": "078001",
+   "at": "078002",
+   "pause": -0.01
+  },
+  {
+   "cut": 398.25,
+   "before": "078002",
+   "at": "078003",
+   "pause": -0.01
+  },
+  {
+   "cut": 403.074,
+   "before": "078003",
+   "at": "078004",
+   "pause": -0.01
+  },
+  {
+   "cut": 407.04,
+   "before": "078004",
+   "at": "078005",
+   "pause": -0.01
+  },
+  {
+   "cut": 412.098,
+   "before": "078005",
+   "at": "078006",
+   "pause": -0.01
+  },
+  {
+   "cut": 415.967,
+   "before": "078006",
+   "at": "078007",
+   "pause": -0.01
+  },
+  {
+   "cut": 419.967,
+   "before": "078007",
+   "at": "078008",
+   "pause": -0.01
+  },
+  {
+   "cut": 423.867,
+   "before": "078008",
+   "at": "078009",
+   "pause": -0.01
+  },
+  {
+   "cut": 428.267,
+   "before": "078009",
+   "at": "078010",
+   "pause": -0.01
+  },
+  {
+   "cut": 432.327,
+   "before": "078010",
+   "at": "078011",
+   "pause": -0.01
+  },
+  {
+   "cut": 436.917,
+   "before": "078011",
+   "at": "078012",
+   "pause": -0.01
+  },
+  {
+   "cut": 442.882,
+   "before": "078012",
+   "at": "078013",
+   "pause": -0.01
+  },
+  {
+   "cut": 448.072,
+   "before": "078013",
+   "at": "078014",
+   "pause": -0.01
+  },
+  {
+   "cut": 457.422,
+   "before": "078014",
+   "at": "078015",
+   "pause": -0.01
+  },
+  {
+   "cut": 462.938,
+   "before": "078015",
+   "at": "078016",
+   "pause": -0.01
+  },
+  {
+   "cut": 466.847,
+   "before": "078016",
+   "at": "078017",
+   "pause": -0.01
+  },
+  {
+   "cut": 473.147,
+   "before": "078017",
+   "at": "078018",
+   "pause": -0.01
+  },
+  {
+   "cut": 480.662,
+   "before": "078018",
+   "at": "078019",
+   "pause": -0.01
+  },
+  {
+   "cut": 487.766,
+   "before": "078019",
+   "at": "078020",
+   "pause": -0.01
+  },
+  {
+   "cut": 493.488,
+   "before": "078020",
+   "at": "078021",
+   "pause": -0.01
+  },
+  {
+   "cut": 499.275,
+   "before": "078021",
+   "at": "078022",
+   "pause": -0.01
+  },
+  {
+   "cut": 503.391,
+   "before": "078022",
+   "at": "078023",
+   "pause": -0.01
+  },
+  {
+   "cut": 508.327,
+   "before": "078023",
+   "at": "078024",
+   "pause": -0.01
+  },
+  {
+   "cut": 516.247,
+   "before": "078024",
+   "at": "078025",
+   "pause": -0.01
+  },
+  {
+   "cut": 521.587,
+   "before": "078025",
+   "at": "078026",
+   "pause": 0.02
+  },
+  {
+   "cut": 527.047,
+   "before": "078026",
+   "at": "078027",
+   "pause": -0.01
+  },
+  {
+   "cut": 532.727,
+   "before": "078027",
+   "at": "078028",
+   "pause": -0.01
+  },
+  {
+   "cut": 539.027,
+   "before": "078028",
+   "at": "078029",
+   "pause": -0.01
+  },
+  {
+   "cut": 544.981,
+   "before": "078029",
+   "at": "078030",
+   "pause": -0.01
+  },
+  {
+   "cut": 551.107,
+   "before": "078030",
+   "at": "078031",
+   "pause": -0.01
+  },
+  {
+   "cut": 556.211,
+   "before": "078031",
+   "at": "078032",
+   "pause": -0.01
+  },
+  {
+   "cut": 560.96,
+   "before": "078032",
+   "at": "078033",
+   "pause": -0.01
+  },
+  {
+   "cut": 564.511,
+   "before": "078033",
+   "at": "078034",
+   "pause": -0.01
+  },
+  {
+   "cut": 568.351,
+   "before": "078034",
+   "at": "078035",
+   "pause": -0.01
+  },
+  {
+   "cut": 576.091,
+   "before": "078035",
+   "at": "078036",
+   "pause": -0.01
+  },
+  {
+   "cut": 584.272,
+   "before": "078036",
+   "at": "078037",
+   "pause": -0.01
+  },
+  {
+   "cut": 595.497,
+   "before": "078037",
+   "at": "078038",
+   "pause": -0.01
+  },
+  {
+   "cut": 610.283,
+   "before": "078038",
+   "at": "078039",
+   "pause": -0.01
+  },
+  {
+   "cut": 621.897,
+   "before": "078039",
+   "at": "078040",
+   "pause": -0.01
+  },
+  {
+   "cut": 644.351,
+   "before": "078040",
+   "at": "079000",
+   "pause": -0.01
+  },
+  {
+   "cut": 648.815,
+   "before": "079000",
+   "at": "079001",
+   "pause": -0.01
+  },
+  {
+   "cut": 652.737,
+   "before": "079001",
+   "at": "079002",
+   "pause": -0.01
+  },
+  {
+   "cut": 656.548,
+   "before": "079002",
+   "at": "079003",
+   "pause": -0.01
+  },
+  {
+   "cut": 659.96,
+   "before": "079003",
+   "at": "079004",
+   "pause": -0.01
+  },
+  {
+   "cut": 663.293,
+   "before": "079004",
+   "at": "079005",
+   "pause": -0.01
+  },
+  {
+   "cut": 667.059,
+   "before": "079005",
+   "at": "079006",
+   "pause": -0.01
+  },
+  {
+   "cut": 670.636,
+   "before": "079006",
+   "at": "079007",
+   "pause": -0.01
+  },
+  {
+   "cut": 673.744,
+   "before": "079007",
+   "at": "079008",
+   "pause": -0.01
+  },
+  {
+   "cut": 679.266,
+   "before": "079008",
+   "at": "079009",
+   "pause": -0.01
+  },
+  {
+   "cut": 682.863,
+   "before": "079009",
+   "at": "079010",
+   "pause": -0.01
+  },
+  {
+   "cut": 690.406,
+   "before": "079010",
+   "at": "079011",
+   "pause": -0.01
+  },
+  {
+   "cut": 696.506,
+   "before": "079011",
+   "at": "079012",
+   "pause": -0.01
+  },
+  {
+   "cut": 702.932,
+   "before": "079012",
+   "at": "079013",
+   "pause": -0.01
+  },
+  {
+   "cut": 708.994,
+   "before": "079013",
+   "at": "079014",
+   "pause": -0.01
+  },
+  {
+   "cut": 712.971,
+   "before": "079014",
+   "at": "079015",
+   "pause": -0.01
+  },
+  {
+   "cut": 717.626,
+   "before": "079015",
+   "at": "079016",
+   "pause": -0.01
+  },
+  {
+   "cut": 724.893,
+   "before": "079016",
+   "at": "079017",
+   "pause": -0.01
+  },
+  {
+   "cut": 731.368,
+   "before": "079017",
+   "at": "079018",
+   "pause": -0.01
+  },
+  {
+   "cut": 737.23,
+   "before": "079018",
+   "at": "079019",
+   "pause": -0.01
+  },
+  {
+   "cut": 742.13,
+   "before": "079019",
+   "at": "079020",
+   "pause": -0.01
+  },
+  {
+   "cut": 746.37,
+   "before": "079020",
+   "at": "079021",
+   "pause": -0.01
+  },
+  {
+   "cut": 749.07,
+   "before": "079021",
+   "at": "079022",
+   "pause": -0.01
+  },
+  {
+   "cut": 753.413,
+   "before": "079022",
+   "at": "079023",
+   "pause": -0.01
+  },
+  {
+   "cut": 755.99,
+   "before": "079023",
+   "at": "079024",
+   "pause": -0.01
+  },
+  {
+   "cut": 760.15,
+   "before": "079024",
+   "at": "079025",
+   "pause": -0.01
+  },
+  {
+   "cut": 767.635,
+   "before": "079025",
+   "at": "079026",
+   "pause": -0.01
+  },
+  {
+   "cut": 774.245,
+   "before": "079026",
+   "at": "079027",
+   "pause": -0.01
+  },
+  {
+   "cut": 782.57,
+   "before": "079027",
+   "at": "079028",
+   "pause": -0.01
+  },
+  {
+   "cut": 787.205,
+   "before": "079028",
+   "at": "079029",
+   "pause": -0.01
+  },
+  {
+   "cut": 792.888,
+   "before": "079029",
+   "at": "079030",
+   "pause": -0.01
+  },
+  {
+   "cut": 797.867,
+   "before": "079030",
+   "at": "079031",
+   "pause": -0.01
+  },
+  {
+   "cut": 803.83,
+   "before": "079031",
+   "at": "079032",
+   "pause": -0.01
+  },
+  {
+   "cut": 807.79,
+   "before": "079032",
+   "at": "079033",
+   "pause": -0.01
+  },
+  {
+   "cut": 813.042,
+   "before": "079033",
+   "at": "079034",
+   "pause": -0.01
+  },
+  {
+   "cut": 822.421,
+   "before": "079034",
+   "at": "079035",
+   "pause": -0.01
+  },
+  {
+   "cut": 828.07,
+   "before": "079035",
+   "at": "079036",
+   "pause": -0.01
+  },
+  {
+   "cut": 833.41,
+   "before": "079036",
+   "at": "079037",
+   "pause": -0.01
+  },
+  {
+   "cut": 837.91,
+   "before": "079037",
+   "at": "079038",
+   "pause": -0.01
+  },
+  {
+   "cut": 841.93,
+   "before": "079038",
+   "at": "079039",
+   "pause": -0.01
+  },
+  {
+   "cut": 847.865,
+   "before": "079039",
+   "at": "079040",
+   "pause": -0.01
+  },
+  {
+   "cut": 857.41,
+   "before": "079040",
+   "at": "079041",
+   "pause": -0.01
+  },
+  {
+   "cut": 863.014,
+   "before": "079041",
+   "at": "079042",
+   "pause": -0.01
+  },
+  {
+   "cut": 869.29,
+   "before": "079042",
+   "at": "079043",
+   "pause": -0.01
+  },
+  {
+   "cut": 874.35,
+   "before": "079043",
+   "at": "079044",
+   "pause": -0.01
+  },
+  {
+   "cut": 878.53,
+   "before": "079044",
+   "at": "079045",
+   "pause": -0.01
+  },
+  {
+   "cut": 888.421,
+   "before": "079045",
+   "at": "079046",
+   "pause": -0.01
+  }
+ ],
+ "boundaries_in_speech": [
+  {
+   "cut": 35.92,
+   "env_db": -16.2,
+   "in_speech": true
+  },
+  {
+   "cut": 387.689,
+   "env_db": -17.1,
+   "in_speech": true
+  },
+  {
+   "cut": 415.967,
+   "env_db": -16.8,
+   "in_speech": true
+  },
+  {
+   "cut": 448.072,
+   "env_db": -18.5,
+   "in_speech": true
+  },
+  {
+   "cut": 462.938,
+   "env_db": -17.8,
+   "in_speech": true
+  },
+  {
+   "cut": 473.147,
+   "env_db": -18.7,
+   "in_speech": true
+  },
+  {
+   "cut": 508.327,
+   "env_db": -12.4,
+   "in_speech": true
+  },
+  {
+   "cut": 516.247,
+   "env_db": -18.0,
+   "in_speech": true
+  },
+  {
+   "cut": 652.737,
+   "env_db": -15.1,
+   "in_speech": true
+  },
+  {
+   "cut": 755.99,
+   "env_db": -18.1,
+   "in_speech": true
+  },
+  {
+   "cut": 782.57,
+   "env_db": -16.1,
+   "in_speech": true
+  },
+  {
+   "cut": 803.83,
+   "env_db": -16.7,
+   "in_speech": true
+  },
+  {
+   "cut": 807.79,
+   "env_db": -18.7,
+   "in_speech": true
+  },
+  {
+   "cut": 828.07,
+   "env_db": -18.0,
+   "in_speech": true
+  },
+  {
+   "cut": 833.41,
+   "env_db": -18.9,
+   "in_speech": true
+  },
+  {
+   "cut": 869.29,
+   "env_db": -18.7,
+   "in_speech": true
+  },
+  {
+   "cut": 874.35,
+   "env_db": -14.5,
+   "in_speech": true
+  },
+  {
+   "cut": 878.53,
+   "env_db": -16.6,
+   "in_speech": true
+  }
+ ],
+ "asr_defects": [
+  {
+   "key": "077006",
+   "recall": 0.667,
+   "extra": [
+    "وزرا"
+   ],
+   "asr": "وزرا أو نظر",
+   "expected": "عُذۡرًا أَوۡ نُذُرًا"
+  },
+  {
+   "key": "077011",
+   "recall": 0.333,
+   "extra": [
+    "روس",
+    "نقب"
+   ],
+   "asr": "وإذا روس نقب",
+   "expected": "وَإِذَا ٱلرُّسُلُ أُقِّتَتۡ"
+  },
+  {
+   "key": "077024",
+   "recall": 0.667,
+   "extra": [
+    "ويدوا"
+   ],
+   "asr": "ويدوا يومئذ للمكذبين",
+   "expected": "وَيۡلࣱ يَوۡمَئِذࣲ لِّلۡمُكَذِّبِينَ"
+  },
+  {
+   "key": "078001",
+   "recall": 0.5,
+   "extra": [
+    "من"
+   ],
+   "asr": "من تسألون",
+   "expected": "عَمَّ يَتَسَآءَلُونَ"
+  },
+  {
+   "key": "078003",
+   "recall": 0.5,
+   "extra": [
+    "يمكي"
+   ],
+   "asr": "الذي يمكي مختلفون",
+   "expected": "ٱلَّذِي هُمۡ فِيهِ مُخۡتَلِفُونَ"
+  },
+  {
+   "key": "079011",
+   "recall": 0.75,
+   "extra": [
+    "اخرا"
+   ],
+   "asr": "إذا كنا عظاماً آخراً",
+   "expected": "أَءِذَا كُنَّا عِظَٰمࣰا نَّٰخِرَةࣰ"
+  },
+  {
+   "key": "079018",
+   "recall": 0.667,
+   "extra": [
+    "كل"
+   ],
+   "asr": "كل هلك إلى أن تذكّى",
+   "expected": "فَقُلۡ هَل لَّكَ إِلَىٰٓ أَن تَزَكَّىٰ"
+  },
+  {
+   "key": "079037",
+   "recall": 0.333,
+   "extra": [
+    "ملطر"
+   ],
+   "asr": "فأما ملطر",
+   "expected": "فَأَمَّا مَن طَغَىٰ"
+  }
+ ],
+ "cut_leaks": [],
+ "fails": [
+  {
+   "key": "077006",
+   "class": "asr_defect",
+   "recall": 0.667,
+   "extra": [
+    "وزرا"
+   ],
+   "lufs": -18.99,
+   "tp": -9.98,
+   "clip": 0
+  },
+  {
+   "key": "077011",
+   "class": "asr_defect",
+   "recall": 0.333,
+   "extra": [
+    "روس",
+    "نقب"
+   ],
+   "lufs": -19.01,
+   "tp": -10.21,
+   "clip": 0
+  },
+  {
+   "key": "077024",
+   "class": "asr_defect",
+   "recall": 0.667,
+   "extra": [
+    "ويدوا"
+   ],
+   "lufs": -19.0,
+   "tp": -10.24,
+   "clip": 0
+  },
+  {
+   "key": "078001",
+   "class": "asr_defect",
+   "recall": 0.5,
+   "extra": [
+    "من"
+   ],
+   "lufs": -19.0,
+   "tp": -10.92,
+   "clip": 0
+  },
+  {
+   "key": "078003",
+   "class": "asr_defect",
+   "recall": 0.5,
+   "extra": [
+    "يمكي"
+   ],
+   "lufs": -19.0,
+   "tp": -10.59,
+   "clip": 0
+  },
+  {
+   "key": "079011",
+   "class": "asr_defect",
+   "recall": 0.75,
+   "extra": [
+    "اخرا"
+   ],
+   "lufs": -19.01,
+   "tp": -10.68,
+   "clip": 0
+  },
+  {
+   "key": "079018",
+   "class": "asr_defect",
+   "recall": 0.667,
+   "extra": [
+    "كل"
+   ],
+   "lufs": -19.01,
+   "tp": -10.35,
+   "clip": 0
+  },
+  {
+   "key": "079037",
+   "class": "asr_defect",
+   "recall": 0.333,
+   "extra": [
+    "ملطر"
+   ],
+   "lufs": -18.98,
+   "tp": -10.81,
+   "clip": 0
+  }
+ ],
+ "files": [
+  {
+   "key": "076026",
+   "class": "ok",
+   "recall": 0.857,
+   "matched": 6,
+   "exp_words": 7,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -9.96,
+   "clip": 0,
+   "size": 60230,
+   "decoded_dur": 7.4281,
+   "seg_dur": 7.428,
+   "t0": 0.0,
+   "t1": 7.428
+  },
+  {
+   "key": "076027",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 8,
+   "exp_words": 8,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.21,
+   "clip": 0,
+   "size": 120207,
+   "decoded_dur": 14.9361,
+   "seg_dur": 14.936,
+   "t0": 7.428,
+   "t1": 22.364
+  },
+  {
+   "key": "076028",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 9,
+   "exp_words": 9,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.08,
+   "clip": 0,
+   "size": 109131,
+   "decoded_dur": 13.5558,
+   "seg_dur": 13.556,
+   "t0": 22.364,
+   "t1": 35.92
+  },
+  {
+   "key": "076029",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 9,
+   "exp_words": 9,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -9.52,
+   "clip": 0,
+   "size": 107877,
+   "decoded_dur": 13.3929,
+   "seg_dur": 13.393,
+   "t0": 35.92,
+   "t1": 49.313
+  },
+  {
+   "key": "076030",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 11,
+   "exp_words": 11,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.13,
+   "clip": 0,
+   "size": 135880,
+   "decoded_dur": 16.8966,
+   "seg_dur": 16.897,
+   "t0": 49.313,
+   "t1": 66.21
+  },
+  {
+   "key": "076031",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 10,
+   "exp_words": 10,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -9.0,
+   "clip": 0,
+   "size": 104115,
+   "decoded_dur": 12.9256,
+   "seg_dur": 12.926,
+   "t0": 66.21,
+   "t1": 79.135
+  },
+  {
+   "key": "077000",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -9.63,
+   "clip": 0,
+   "size": 39332,
+   "decoded_dur": 4.8141,
+   "seg_dur": 4.814,
+   "t0": 79.135,
+   "t1": 83.949
+  },
+  {
+   "key": "077001",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -9.55,
+   "clip": 0,
+   "size": 29719,
+   "decoded_dur": 3.607,
+   "seg_dur": 3.607,
+   "t0": 83.949,
+   "t1": 87.556
+  },
+  {
+   "key": "077002",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.1,
+   "clip": 0,
+   "size": 27629,
+   "decoded_dur": 3.3524,
+   "seg_dur": 3.352,
+   "t0": 87.556,
+   "t1": 90.908
+  },
+  {
+   "key": "077003",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.03,
+   "tp": -9.72,
+   "clip": 0,
+   "size": 33062,
+   "decoded_dur": 4.0466,
+   "seg_dur": 4.047,
+   "t0": 90.908,
+   "t1": 94.955
+  },
+  {
+   "key": "077004",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.55,
+   "clip": 0,
+   "size": 28256,
+   "decoded_dur": 3.4463,
+   "seg_dur": 3.446,
+   "t0": 94.955,
+   "t1": 98.401
+  },
+  {
+   "key": "077005",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -9.92,
+   "clip": 0,
+   "size": 27211,
+   "decoded_dur": 3.3125,
+   "seg_dur": 3.312,
+   "t0": 98.401,
+   "t1": 101.714
+  },
+  {
+   "key": "077006",
+   "class": "asr_defect",
+   "recall": 0.667,
+   "matched": 2,
+   "exp_words": 3,
+   "extra": [
+    "وزرا"
+   ],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -9.98,
+   "clip": 0,
+   "size": 26166,
+   "decoded_dur": 3.1828,
+   "seg_dur": 3.183,
+   "t0": 101.714,
+   "t1": 104.897
+  },
+  {
+   "key": "077007",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.51,
+   "clip": 0,
+   "size": 42048,
+   "decoded_dur": 5.1583,
+   "seg_dur": 5.158,
+   "t0": 104.897,
+   "t1": 110.055
+  },
+  {
+   "key": "077008",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -7.52,
+   "clip": 0,
+   "size": 32853,
+   "decoded_dur": 4.0159,
+   "seg_dur": 4.016,
+   "t0": 110.055,
+   "t1": 114.071
+  },
+  {
+   "key": "077009",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.05,
+   "clip": 0,
+   "size": 36615,
+   "decoded_dur": 4.4898,
+   "seg_dur": 4.49,
+   "t0": 114.071,
+   "t1": 118.561
+  },
+  {
+   "key": "077010",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -9.97,
+   "clip": 0,
+   "size": 33271,
+   "decoded_dur": 4.0608,
+   "seg_dur": 4.061,
+   "t0": 118.561,
+   "t1": 122.621
+  },
+  {
+   "key": "077011",
+   "class": "asr_defect",
+   "recall": 0.333,
+   "matched": 1,
+   "exp_words": 3,
+   "extra": [
+    "روس",
+    "نقب"
+   ],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.21,
+   "clip": 0,
+   "size": 21986,
+   "decoded_dur": 2.654,
+   "seg_dur": 2.654,
+   "t0": 122.621,
+   "t1": 125.275
+  },
+  {
+   "key": "077012",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [
+    "وقتت"
+   ],
+   "leaks": [],
+   "lufs": -18.96,
+   "tp": -9.35,
+   "clip": 0,
+   "size": 41839,
+   "decoded_dur": 5.1383,
+   "seg_dur": 5.138,
+   "t0": 125.275,
+   "t1": 130.414
+  },
+  {
+   "key": "077013",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [
+    "من"
+   ],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -9.23,
+   "clip": 0,
+   "size": 18852,
+   "decoded_dur": 2.2698,
+   "seg_dur": 2.27,
+   "t0": 130.414,
+   "t1": 132.683
+  },
+  {
+   "key": "077014",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.47,
+   "clip": 0,
+   "size": 47900,
+   "decoded_dur": 5.8816,
+   "seg_dur": 5.882,
+   "t0": 132.683,
+   "t1": 138.565
+  },
+  {
+   "key": "077015",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.12,
+   "clip": 0,
+   "size": 52288,
+   "decoded_dur": 6.4304,
+   "seg_dur": 6.43,
+   "t0": 138.565,
+   "t1": 144.995
+  },
+  {
+   "key": "077016",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.63,
+   "clip": 0,
+   "size": 35988,
+   "decoded_dur": 4.41,
+   "seg_dur": 4.41,
+   "t0": 144.995,
+   "t1": 149.405
+  },
+  {
+   "key": "077017",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.49,
+   "clip": 0,
+   "size": 47900,
+   "decoded_dur": 5.8866,
+   "seg_dur": 5.887,
+   "t0": 149.405,
+   "t1": 155.292
+  },
+  {
+   "key": "077018",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.42,
+   "clip": 0,
+   "size": 43720,
+   "decoded_dur": 5.3578,
+   "seg_dur": 5.358,
+   "t0": 155.292,
+   "t1": 160.65
+  },
+  {
+   "key": "077019",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.5,
+   "clip": 0,
+   "size": 53960,
+   "decoded_dur": 6.6499,
+   "seg_dur": 6.65,
+   "t0": 160.65,
+   "t1": 167.3
+  },
+  {
+   "key": "077020",
+   "class": "ok",
+   "recall": 0.8,
+   "matched": 4,
+   "exp_words": 5,
+   "extra": [
+    "نحنكم"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.63,
+   "clip": 0,
+   "size": 76948,
+   "decoded_dur": 9.5333,
+   "seg_dur": 9.533,
+   "t0": 167.3,
+   "t1": 176.833
+  },
+  {
+   "key": "077021",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.26,
+   "clip": 0,
+   "size": 55005,
+   "decoded_dur": 6.7896,
+   "seg_dur": 6.79,
+   "t0": 176.833,
+   "t1": 183.623
+  },
+  {
+   "key": "077022",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.18,
+   "clip": 0,
+   "size": 42048,
+   "decoded_dur": 5.1633,
+   "seg_dur": 5.163,
+   "t0": 183.623,
+   "t1": 188.786
+  },
+  {
+   "key": "077023",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.61,
+   "clip": 0,
+   "size": 43511,
+   "decoded_dur": 5.3478,
+   "seg_dur": 5.348,
+   "t0": 188.786,
+   "t1": 194.134
+  },
+  {
+   "key": "077024",
+   "class": "asr_defect",
+   "recall": 0.667,
+   "matched": 2,
+   "exp_words": 3,
+   "extra": [
+    "ويدوا"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.24,
+   "clip": 0,
+   "size": 53333,
+   "decoded_dur": 6.58,
+   "seg_dur": 6.58,
+   "t0": 194.134,
+   "t1": 200.714
+  },
+  {
+   "key": "077025",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [
+    "هل"
+   ],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -9.88,
+   "clip": 0,
+   "size": 35152,
+   "decoded_dur": 4.3002,
+   "seg_dur": 4.3,
+   "t0": 200.714,
+   "t1": 205.014
+  },
+  {
+   "key": "077026",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.73,
+   "clip": 0,
+   "size": 39750,
+   "decoded_dur": 4.8739,
+   "seg_dur": 4.874,
+   "t0": 205.014,
+   "t1": 209.888
+  },
+  {
+   "key": "077027",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 7,
+   "exp_words": 7,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.34,
+   "clip": 0,
+   "size": 108713,
+   "decoded_dur": 13.4893,
+   "seg_dur": 13.489,
+   "t0": 209.888,
+   "t1": 223.377
+  },
+  {
+   "key": "077028",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.33,
+   "clip": 0,
+   "size": 47482,
+   "decoded_dur": 5.8417,
+   "seg_dur": 5.842,
+   "t0": 223.377,
+   "t1": 229.219
+  },
+  {
+   "key": "077029",
+   "class": "ok",
+   "recall": 0.833,
+   "matched": 5,
+   "exp_words": 6,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -9.7,
+   "clip": 0,
+   "size": 76530,
+   "decoded_dur": 9.4585,
+   "seg_dur": 9.459,
+   "t0": 229.219,
+   "t1": 238.678
+  },
+  {
+   "key": "077030",
+   "class": "ok",
+   "recall": 0.833,
+   "matched": 5,
+   "exp_words": 6,
+   "extra": [
+    "في"
+   ],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.56,
+   "clip": 0,
+   "size": 58976,
+   "decoded_dur": 7.2735,
+   "seg_dur": 7.273,
+   "t0": 238.678,
+   "t1": 245.951
+  },
+  {
+   "key": "077031",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.75,
+   "clip": 0,
+   "size": 43511,
+   "decoded_dur": 5.3379,
+   "seg_dur": 5.338,
+   "t0": 245.951,
+   "t1": 251.289
+  },
+  {
+   "key": "077032",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.97,
+   "tp": -10.3,
+   "clip": 0,
+   "size": 49781,
+   "decoded_dur": 6.1211,
+   "seg_dur": 6.121,
+   "t0": 251.289,
+   "t1": 257.41
+  },
+  {
+   "key": "077033",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.01,
+   "clip": 0,
+   "size": 44765,
+   "decoded_dur": 5.4975,
+   "seg_dur": 5.498,
+   "t0": 257.41,
+   "t1": 262.907
+  },
+  {
+   "key": "077034",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.5,
+   "clip": 0,
+   "size": 54378,
+   "decoded_dur": 6.7098,
+   "seg_dur": 6.71,
+   "t0": 262.907,
+   "t1": 269.617
+  },
+  {
+   "key": "077035",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -9.74,
+   "clip": 0,
+   "size": 44974,
+   "decoded_dur": 5.514,
+   "seg_dur": 5.512,
+   "t0": 269.617,
+   "t1": 275.13
+  },
+  {
+   "key": "077036",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [
+    "فيا"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.58,
+   "clip": 0,
+   "size": 45392,
+   "decoded_dur": 5.5773,
+   "seg_dur": 5.577,
+   "t0": 275.13,
+   "t1": 280.707
+  },
+  {
+   "key": "077037",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.65,
+   "clip": 0,
+   "size": 50617,
+   "decoded_dur": 6.2259,
+   "seg_dur": 6.226,
+   "t0": 280.707,
+   "t1": 286.933
+  },
+  {
+   "key": "077038",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -9.97,
+   "clip": 0,
+   "size": 61484,
+   "decoded_dur": 7.5927,
+   "seg_dur": 7.593,
+   "t0": 286.933,
+   "t1": 294.526
+  },
+  {
+   "key": "077039",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -9.94,
+   "clip": 0,
+   "size": 53960,
+   "decoded_dur": 6.6599,
+   "seg_dur": 6.66,
+   "t0": 294.526,
+   "t1": 301.185
+  },
+  {
+   "key": "077040",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [
+    "اذن"
+   ],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.48,
+   "clip": 0,
+   "size": 56468,
+   "decoded_dur": 6.9642,
+   "seg_dur": 6.964,
+   "t0": 301.185,
+   "t1": 308.15
+  },
+  {
+   "key": "077041",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.31,
+   "clip": 0,
+   "size": 61484,
+   "decoded_dur": 7.5878,
+   "seg_dur": 7.588,
+   "t0": 308.15,
+   "t1": 315.737
+  },
+  {
+   "key": "077042",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.31,
+   "clip": 0,
+   "size": 49990,
+   "decoded_dur": 6.141,
+   "seg_dur": 6.141,
+   "t0": 315.737,
+   "t1": 321.878
+  },
+  {
+   "key": "077043",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.44,
+   "clip": 0,
+   "size": 77993,
+   "decoded_dur": 9.658,
+   "seg_dur": 9.658,
+   "t0": 321.878,
+   "t1": 331.537
+  },
+  {
+   "key": "077044",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.18,
+   "clip": 0,
+   "size": 48109,
+   "decoded_dur": 5.9166,
+   "seg_dur": 5.917,
+   "t0": 331.537,
+   "t1": 337.453
+  },
+  {
+   "key": "077045",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.15,
+   "clip": 0,
+   "size": 54796,
+   "decoded_dur": 6.7497,
+   "seg_dur": 6.75,
+   "t0": 337.453,
+   "t1": 344.203
+  },
+  {
+   "key": "077046",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.27,
+   "clip": 0,
+   "size": 70470,
+   "decoded_dur": 8.7202,
+   "seg_dur": 8.72,
+   "t0": 344.203,
+   "t1": 352.923
+  },
+  {
+   "key": "077047",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.03,
+   "tp": -10.7,
+   "clip": 0,
+   "size": 53333,
+   "decoded_dur": 6.58,
+   "seg_dur": 6.58,
+   "t0": 352.923,
+   "t1": 359.503
+  },
+  {
+   "key": "077048",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.83,
+   "clip": 0,
+   "size": 53960,
+   "decoded_dur": 6.6399,
+   "seg_dur": 6.64,
+   "t0": 359.503,
+   "t1": 366.143
+  },
+  {
+   "key": "077049",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [
+    "اذن"
+   ],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.75,
+   "clip": 0,
+   "size": 57095,
+   "decoded_dur": 7.034,
+   "seg_dur": 7.034,
+   "t0": 366.143,
+   "t1": 373.177
+  },
+  {
+   "key": "077050",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.18,
+   "clip": 0,
+   "size": 67544,
+   "decoded_dur": 8.346,
+   "seg_dur": 8.346,
+   "t0": 373.177,
+   "t1": 381.523
+  },
+  {
+   "key": "078000",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.28,
+   "clip": 0,
+   "size": 50199,
+   "decoded_dur": 6.167,
+   "seg_dur": 6.166,
+   "t0": 381.523,
+   "t1": 387.689
+  },
+  {
+   "key": "078001",
+   "class": "asr_defect",
+   "recall": 0.5,
+   "matched": 1,
+   "exp_words": 2,
+   "extra": [
+    "من"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.92,
+   "clip": 0,
+   "size": 47482,
+   "decoded_dur": 5.8274,
+   "seg_dur": 5.827,
+   "t0": 387.689,
+   "t1": 393.516
+  },
+  {
+   "key": "078002",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.16,
+   "clip": 0,
+   "size": 38705,
+   "decoded_dur": 4.7342,
+   "seg_dur": 4.734,
+   "t0": 393.516,
+   "t1": 398.25
+  },
+  {
+   "key": "078003",
+   "class": "asr_defect",
+   "recall": 0.5,
+   "matched": 2,
+   "exp_words": 4,
+   "extra": [
+    "يمكي"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.59,
+   "clip": 0,
+   "size": 39332,
+   "decoded_dur": 4.824,
+   "seg_dur": 4.824,
+   "t0": 398.25,
+   "t1": 403.074
+  },
+  {
+   "key": "078004",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.08,
+   "clip": 0,
+   "size": 32435,
+   "decoded_dur": 3.966,
+   "seg_dur": 3.966,
+   "t0": 403.074,
+   "t1": 407.04
+  },
+  {
+   "key": "078005",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.62,
+   "clip": 0,
+   "size": 41213,
+   "decoded_dur": 5.0585,
+   "seg_dur": 5.059,
+   "t0": 407.04,
+   "t1": 412.098
+  },
+  {
+   "key": "078006",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [
+    "هل"
+   ],
+   "leaks": [],
+   "lufs": -18.97,
+   "tp": -10.75,
+   "clip": 0,
+   "size": 31808,
+   "decoded_dur": 3.8683,
+   "seg_dur": 3.868,
+   "t0": 412.098,
+   "t1": 415.967
+  },
+  {
+   "key": "078007",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.41,
+   "clip": 0,
+   "size": 32853,
+   "decoded_dur": 4.0,
+   "seg_dur": 4.0,
+   "t0": 415.967,
+   "t1": 419.967
+  },
+  {
+   "key": "078008",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.03,
+   "tp": -10.89,
+   "clip": 0,
+   "size": 32017,
+   "decoded_dur": 3.9,
+   "seg_dur": 3.9,
+   "t0": 419.967,
+   "t1": 423.867
+  },
+  {
+   "key": "078009",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.64,
+   "clip": 0,
+   "size": 35988,
+   "decoded_dur": 4.4,
+   "seg_dur": 4.4,
+   "t0": 423.867,
+   "t1": 428.267
+  },
+  {
+   "key": "078010",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -7.84,
+   "clip": 0,
+   "size": 33271,
+   "decoded_dur": 4.0609,
+   "seg_dur": 4.061,
+   "t0": 428.267,
+   "t1": 432.327
+  },
+  {
+   "key": "078011",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.15,
+   "clip": 0,
+   "size": 37451,
+   "decoded_dur": 4.5896,
+   "seg_dur": 4.59,
+   "t0": 432.327,
+   "t1": 436.917
+  },
+  {
+   "key": "078012",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.21,
+   "clip": 0,
+   "size": 48527,
+   "decoded_dur": 5.9645,
+   "seg_dur": 5.965,
+   "t0": 436.917,
+   "t1": 442.882
+  },
+  {
+   "key": "078013",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.41,
+   "clip": 0,
+   "size": 42257,
+   "decoded_dur": 5.1901,
+   "seg_dur": 5.19,
+   "t0": 442.882,
+   "t1": 448.072
+  },
+  {
+   "key": "078014",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.75,
+   "clip": 0,
+   "size": 75485,
+   "decoded_dur": 9.3499,
+   "seg_dur": 9.35,
+   "t0": 448.072,
+   "t1": 457.422
+  },
+  {
+   "key": "078015",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.97,
+   "clip": 0,
+   "size": 44974,
+   "decoded_dur": 5.5163,
+   "seg_dur": 5.516,
+   "t0": 457.422,
+   "t1": 462.938
+  },
+  {
+   "key": "078016",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.62,
+   "clip": 0,
+   "size": 32017,
+   "decoded_dur": 3.9087,
+   "seg_dur": 3.909,
+   "t0": 462.938,
+   "t1": 466.847
+  },
+  {
+   "key": "078017",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.55,
+   "clip": 0,
+   "size": 51244,
+   "decoded_dur": 6.3,
+   "seg_dur": 6.3,
+   "t0": 466.847,
+   "t1": 473.147
+  },
+  {
+   "key": "078018",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -9.85,
+   "clip": 0,
+   "size": 60857,
+   "decoded_dur": 7.515,
+   "seg_dur": 7.515,
+   "t0": 473.147,
+   "t1": 480.662
+  },
+  {
+   "key": "078019",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.74,
+   "clip": 0,
+   "size": 57513,
+   "decoded_dur": 7.1049,
+   "seg_dur": 7.105,
+   "t0": 480.662,
+   "t1": 487.766
+  },
+  {
+   "key": "078020",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -9.49,
+   "clip": 0,
+   "size": 46646,
+   "decoded_dur": 5.7229,
+   "seg_dur": 5.722,
+   "t0": 487.766,
+   "t1": 493.488
+  },
+  {
+   "key": "078021",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.43,
+   "clip": 0,
+   "size": 47064,
+   "decoded_dur": 5.7868,
+   "seg_dur": 5.787,
+   "t0": 493.488,
+   "t1": 499.275
+  },
+  {
+   "key": "078022",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.34,
+   "clip": 0,
+   "size": 33689,
+   "decoded_dur": 4.1156,
+   "seg_dur": 4.116,
+   "t0": 499.275,
+   "t1": 503.391
+  },
+  {
+   "key": "078023",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [
+    "لا"
+   ],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.7,
+   "clip": 0,
+   "size": 40168,
+   "decoded_dur": 4.9356,
+   "seg_dur": 4.936,
+   "t0": 503.391,
+   "t1": 508.327
+  },
+  {
+   "key": "078024",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.68,
+   "clip": 0,
+   "size": 64200,
+   "decoded_dur": 7.92,
+   "seg_dur": 7.92,
+   "t0": 508.327,
+   "t1": 516.247
+  },
+  {
+   "key": "078025",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.48,
+   "clip": 0,
+   "size": 43511,
+   "decoded_dur": 5.34,
+   "seg_dur": 5.34,
+   "t0": 516.247,
+   "t1": 521.587
+  },
+  {
+   "key": "078026",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.06,
+   "clip": 0,
+   "size": 44556,
+   "decoded_dur": 5.4617,
+   "seg_dur": 5.46,
+   "t0": 521.587,
+   "t1": 527.047
+  },
+  {
+   "key": "078027",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -11.09,
+   "clip": 0,
+   "size": 46228,
+   "decoded_dur": 5.68,
+   "seg_dur": 5.68,
+   "t0": 527.047,
+   "t1": 532.727
+  },
+  {
+   "key": "078028",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.46,
+   "clip": 0,
+   "size": 51244,
+   "decoded_dur": 6.3,
+   "seg_dur": 6.3,
+   "t0": 532.727,
+   "t1": 539.027
+  },
+  {
+   "key": "078029",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [
+    "فذوك"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.04,
+   "clip": 0,
+   "size": 48318,
+   "decoded_dur": 5.9549,
+   "seg_dur": 5.955,
+   "t0": 539.027,
+   "t1": 544.981
+  },
+  {
+   "key": "078030",
+   "class": "ok",
+   "recall": 0.8,
+   "matched": 4,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.23,
+   "clip": 0,
+   "size": 49781,
+   "decoded_dur": 6.1261,
+   "seg_dur": 6.126,
+   "t0": 544.981,
+   "t1": 551.107
+  },
+  {
+   "key": "078031",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.03,
+   "tp": -10.58,
+   "clip": 0,
+   "size": 41630,
+   "decoded_dur": 5.1039,
+   "seg_dur": 5.104,
+   "t0": 551.107,
+   "t1": 556.211
+  },
+  {
+   "key": "078032",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.65,
+   "clip": 0,
+   "size": 38705,
+   "decoded_dur": 4.7487,
+   "seg_dur": 4.749,
+   "t0": 556.211,
+   "t1": 560.96
+  },
+  {
+   "key": "078033",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.97,
+   "tp": -10.48,
+   "clip": 0,
+   "size": 29092,
+   "decoded_dur": 3.5513,
+   "seg_dur": 3.551,
+   "t0": 560.96,
+   "t1": 564.511
+  },
+  {
+   "key": "078034",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -8.09,
+   "clip": 0,
+   "size": 31390,
+   "decoded_dur": 3.84,
+   "seg_dur": 3.84,
+   "t0": 564.511,
+   "t1": 568.351
+  },
+  {
+   "key": "078035",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -8.69,
+   "clip": 0,
+   "size": 62737,
+   "decoded_dur": 7.7393,
+   "seg_dur": 7.739,
+   "t0": 568.351,
+   "t1": 576.091
+  },
+  {
+   "key": "078036",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.03,
+   "clip": 0,
+   "size": 66290,
+   "decoded_dur": 8.1814,
+   "seg_dur": 8.181,
+   "t0": 576.091,
+   "t1": 584.272
+  },
+  {
+   "key": "078037",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 10,
+   "exp_words": 10,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.03,
+   "clip": 0,
+   "size": 90532,
+   "decoded_dur": 11.2245,
+   "seg_dur": 11.224,
+   "t0": 584.272,
+   "t1": 595.497
+  },
+  {
+   "key": "078038",
+   "class": "ok",
+   "recall": 0.929,
+   "matched": 13,
+   "exp_words": 14,
+   "extra": [
+    "يكون"
+   ],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.68,
+   "clip": 0,
+   "size": 119162,
+   "decoded_dur": 14.7874,
+   "seg_dur": 14.786,
+   "t0": 595.497,
+   "t1": 610.283
+  },
+  {
+   "key": "078039",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 9,
+   "exp_words": 9,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -10.54,
+   "clip": 0,
+   "size": 93666,
+   "decoded_dur": 11.6136,
+   "seg_dur": 11.614,
+   "t0": 610.283,
+   "t1": 621.897
+  },
+  {
+   "key": "078040",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 15,
+   "exp_words": 15,
+   "extra": [
+    "يا"
+   ],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.39,
+   "clip": 0,
+   "size": 180393,
+   "decoded_dur": 22.454,
+   "seg_dur": 22.454,
+   "t0": 621.897,
+   "t1": 644.351
+  },
+  {
+   "key": "079000",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -9.98,
+   "clip": 0,
+   "size": 36406,
+   "decoded_dur": 4.4649,
+   "seg_dur": 4.465,
+   "t0": 644.351,
+   "t1": 648.815
+  },
+  {
+   "key": "079001",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.92,
+   "clip": 0,
+   "size": 32226,
+   "decoded_dur": 3.9211,
+   "seg_dur": 3.921,
+   "t0": 648.815,
+   "t1": 652.737
+  },
+  {
+   "key": "079002",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -10.12,
+   "clip": 0,
+   "size": 31181,
+   "decoded_dur": 3.8113,
+   "seg_dur": 3.811,
+   "t0": 652.737,
+   "t1": 656.548
+  },
+  {
+   "key": "079003",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.97,
+   "tp": -10.07,
+   "clip": 0,
+   "size": 28047,
+   "decoded_dur": 3.4122,
+   "seg_dur": 3.412,
+   "t0": 656.548,
+   "t1": 659.96
+  },
+  {
+   "key": "079004",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.55,
+   "clip": 0,
+   "size": 27420,
+   "decoded_dur": 3.3324,
+   "seg_dur": 3.332,
+   "t0": 659.96,
+   "t1": 663.293
+  },
+  {
+   "key": "079005",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -9.89,
+   "clip": 0,
+   "size": 30973,
+   "decoded_dur": 3.7664,
+   "seg_dur": 3.766,
+   "t0": 663.293,
+   "t1": 667.059
+  },
+  {
+   "key": "079006",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.61,
+   "clip": 0,
+   "size": 29301,
+   "decoded_dur": 3.5769,
+   "seg_dur": 3.577,
+   "t0": 667.059,
+   "t1": 670.636
+  },
+  {
+   "key": "079007",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.31,
+   "clip": 0,
+   "size": 25539,
+   "decoded_dur": 3.1079,
+   "seg_dur": 3.108,
+   "t0": 670.636,
+   "t1": 673.744
+  },
+  {
+   "key": "079008",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [
+    "اذ"
+   ],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.1,
+   "clip": 0,
+   "size": 44974,
+   "decoded_dur": 5.5224,
+   "seg_dur": 5.522,
+   "t0": 673.744,
+   "t1": 679.266
+  },
+  {
+   "key": "079009",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -7.49,
+   "clip": 0,
+   "size": 29510,
+   "decoded_dur": 3.5968,
+   "seg_dur": 3.597,
+   "t0": 679.266,
+   "t1": 682.863
+  },
+  {
+   "key": "079010",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.67,
+   "clip": 0,
+   "size": 61066,
+   "decoded_dur": 7.5434,
+   "seg_dur": 7.543,
+   "t0": 682.863,
+   "t1": 690.406
+  },
+  {
+   "key": "079011",
+   "class": "asr_defect",
+   "recall": 0.75,
+   "matched": 3,
+   "exp_words": 4,
+   "extra": [
+    "اخرا"
+   ],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.68,
+   "clip": 0,
+   "size": 49572,
+   "decoded_dur": 6.1,
+   "seg_dur": 6.1,
+   "t0": 690.406,
+   "t1": 696.506
+  },
+  {
+   "key": "079012",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.31,
+   "clip": 0,
+   "size": 52079,
+   "decoded_dur": 6.426,
+   "seg_dur": 6.426,
+   "t0": 696.506,
+   "t1": 702.932
+  },
+  {
+   "key": "079013",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -9.95,
+   "clip": 0,
+   "size": 49363,
+   "decoded_dur": 6.0625,
+   "seg_dur": 6.061,
+   "t0": 702.932,
+   "t1": 708.994
+  },
+  {
+   "key": "079014",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.96,
+   "tp": -9.46,
+   "clip": 0,
+   "size": 32644,
+   "decoded_dur": 3.9778,
+   "seg_dur": 3.978,
+   "t0": 708.994,
+   "t1": 712.971
+  },
+  {
+   "key": "079015",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.04,
+   "clip": 0,
+   "size": 38078,
+   "decoded_dur": 4.655,
+   "seg_dur": 4.655,
+   "t0": 712.971,
+   "t1": 717.626
+  },
+  {
+   "key": "079016",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [
+    "في"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.8,
+   "clip": 0,
+   "size": 58976,
+   "decoded_dur": 7.2661,
+   "seg_dur": 7.266,
+   "t0": 717.626,
+   "t1": 724.893
+  },
+  {
+   "key": "079017",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.09,
+   "clip": 0,
+   "size": 52497,
+   "decoded_dur": 6.4753,
+   "seg_dur": 6.475,
+   "t0": 724.893,
+   "t1": 731.368
+  },
+  {
+   "key": "079018",
+   "class": "asr_defect",
+   "recall": 0.667,
+   "matched": 4,
+   "exp_words": 6,
+   "extra": [
+    "كل"
+   ],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.35,
+   "clip": 0,
+   "size": 47691,
+   "decoded_dur": 5.8624,
+   "seg_dur": 5.862,
+   "t0": 731.368,
+   "t1": 737.23
+  },
+  {
+   "key": "079019",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.73,
+   "clip": 0,
+   "size": 39959,
+   "decoded_dur": 4.9,
+   "seg_dur": 4.9,
+   "t0": 737.23,
+   "t1": 742.13
+  },
+  {
+   "key": "079020",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.11,
+   "clip": 0,
+   "size": 34734,
+   "decoded_dur": 4.24,
+   "seg_dur": 4.24,
+   "t0": 742.13,
+   "t1": 746.37
+  },
+  {
+   "key": "079021",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.42,
+   "clip": 0,
+   "size": 22404,
+   "decoded_dur": 2.7,
+   "seg_dur": 2.7,
+   "t0": 746.37,
+   "t1": 749.07
+  },
+  {
+   "key": "079022",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.6,
+   "clip": 0,
+   "size": 35570,
+   "decoded_dur": 4.3425,
+   "seg_dur": 4.342,
+   "t0": 749.07,
+   "t1": 753.413
+  },
+  {
+   "key": "079023",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [
+    "رف"
+   ],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -10.3,
+   "clip": 0,
+   "size": 21359,
+   "decoded_dur": 2.5775,
+   "seg_dur": 2.578,
+   "t0": 753.413,
+   "t1": 755.99
+  },
+  {
+   "key": "079024",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.77,
+   "clip": 0,
+   "size": 34107,
+   "decoded_dur": 4.16,
+   "seg_dur": 4.16,
+   "t0": 755.99,
+   "t1": 760.15
+  },
+  {
+   "key": "079025",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.35,
+   "clip": 0,
+   "size": 60648,
+   "decoded_dur": 7.4852,
+   "seg_dur": 7.485,
+   "t0": 760.15,
+   "t1": 767.635
+  },
+  {
+   "key": "079026",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -10.39,
+   "clip": 0,
+   "size": 53751,
+   "decoded_dur": 6.6111,
+   "seg_dur": 6.61,
+   "t0": 767.635,
+   "t1": 774.245
+  },
+  {
+   "key": "079027",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 6,
+   "exp_words": 6,
+   "extra": [
+    "هل"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.35,
+   "clip": 0,
+   "size": 67335,
+   "decoded_dur": 8.3249,
+   "seg_dur": 8.325,
+   "t0": 774.245,
+   "t1": 782.57
+  },
+  {
+   "key": "079028",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.03,
+   "tp": -9.2,
+   "clip": 0,
+   "size": 37869,
+   "decoded_dur": 4.635,
+   "seg_dur": 4.635,
+   "t0": 782.57,
+   "t1": 787.205
+  },
+  {
+   "key": "079029",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -9.81,
+   "clip": 0,
+   "size": 46228,
+   "decoded_dur": 5.6828,
+   "seg_dur": 5.683,
+   "t0": 787.205,
+   "t1": 792.888
+  },
+  {
+   "key": "079030",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -11.09,
+   "clip": 0,
+   "size": 40586,
+   "decoded_dur": 4.9787,
+   "seg_dur": 4.979,
+   "t0": 792.888,
+   "t1": 797.867
+  },
+  {
+   "key": "079031",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.93,
+   "clip": 0,
+   "size": 48527,
+   "decoded_dur": 5.9635,
+   "seg_dur": 5.964,
+   "t0": 797.867,
+   "t1": 803.83
+  },
+  {
+   "key": "079032",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 2,
+   "exp_words": 2,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.96,
+   "clip": 0,
+   "size": 32435,
+   "decoded_dur": 3.96,
+   "seg_dur": 3.96,
+   "t0": 803.83,
+   "t1": 807.79
+  },
+  {
+   "key": "079033",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [
+    "و"
+   ],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.47,
+   "clip": 0,
+   "size": 42884,
+   "decoded_dur": 5.2527,
+   "seg_dur": 5.252,
+   "t0": 807.79,
+   "t1": 813.042
+  },
+  {
+   "key": "079034",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.86,
+   "clip": 0,
+   "size": 75903,
+   "decoded_dur": 9.3801,
+   "seg_dur": 9.379,
+   "t0": 813.042,
+   "t1": 822.421
+  },
+  {
+   "key": "079035",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.02,
+   "tp": -10.11,
+   "clip": 0,
+   "size": 46019,
+   "decoded_dur": 5.6493,
+   "seg_dur": 5.649,
+   "t0": 822.421,
+   "t1": 828.07
+  },
+  {
+   "key": "079036",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.76,
+   "clip": 0,
+   "size": 43511,
+   "decoded_dur": 5.34,
+   "seg_dur": 5.34,
+   "t0": 828.07,
+   "t1": 833.41
+  },
+  {
+   "key": "079037",
+   "class": "asr_defect",
+   "recall": 0.333,
+   "matched": 1,
+   "exp_words": 3,
+   "extra": [
+    "ملطر"
+   ],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.81,
+   "clip": 0,
+   "size": 36824,
+   "decoded_dur": 4.5,
+   "seg_dur": 4.5,
+   "t0": 833.41,
+   "t1": 837.91
+  },
+  {
+   "key": "079038",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.95,
+   "clip": 0,
+   "size": 32853,
+   "decoded_dur": 4.02,
+   "seg_dur": 4.02,
+   "t0": 837.91,
+   "t1": 841.93
+  },
+  {
+   "key": "079039",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.26,
+   "clip": 0,
+   "size": 48318,
+   "decoded_dur": 5.935,
+   "seg_dur": 5.935,
+   "t0": 841.93,
+   "t1": 847.865
+  },
+  {
+   "key": "079040",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 9,
+   "exp_words": 9,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.91,
+   "clip": 0,
+   "size": 77157,
+   "decoded_dur": 9.545,
+   "seg_dur": 9.545,
+   "t0": 847.865,
+   "t1": 857.41
+  },
+  {
+   "key": "079041",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.96,
+   "tp": -10.46,
+   "clip": 0,
+   "size": 45601,
+   "decoded_dur": 5.6034,
+   "seg_dur": 5.603,
+   "t0": 857.41,
+   "t1": 863.014
+  },
+  {
+   "key": "079042",
+   "class": "ok",
+   "recall": 0.8,
+   "matched": 4,
+   "exp_words": 5,
+   "extra": [
+    "علي"
+   ],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.93,
+   "clip": 0,
+   "size": 51035,
+   "decoded_dur": 6.2766,
+   "seg_dur": 6.277,
+   "t0": 863.014,
+   "t1": 869.29
+  },
+  {
+   "key": "079043",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 4,
+   "exp_words": 4,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.0,
+   "tp": -10.03,
+   "clip": 0,
+   "size": 41213,
+   "decoded_dur": 5.06,
+   "seg_dur": 5.06,
+   "t0": 869.29,
+   "t1": 874.35
+  },
+  {
+   "key": "079044",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 3,
+   "exp_words": 3,
+   "extra": [],
+   "leaks": [],
+   "lufs": -19.01,
+   "tp": -10.49,
+   "clip": 0,
+   "size": 34316,
+   "decoded_dur": 4.1817,
+   "seg_dur": 4.18,
+   "t0": 874.35,
+   "t1": 878.53
+  },
+  {
+   "key": "079045",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 5,
+   "exp_words": 5,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.98,
+   "tp": -10.45,
+   "clip": 0,
+   "size": 79874,
+   "decoded_dur": 9.8907,
+   "seg_dur": 9.891,
+   "t0": 878.53,
+   "t1": 888.421
+  },
+  {
+   "key": "079046",
+   "class": "ok",
+   "recall": 1.0,
+   "matched": 9,
+   "exp_words": 9,
+   "extra": [],
+   "leaks": [],
+   "lufs": -18.99,
+   "tp": -10.32,
+   "clip": 0,
+   "size": 93666,
+   "decoded_dur": 11.602,
+   "seg_dur": 11.602,
+   "t0": 888.421,
+   "t1": 900.023
+  }
+ ]
+}
