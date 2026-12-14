@@ -1,0 +1,179 @@
+{
+ "range": "047-055",
+ "reciter": "أحمد عيسى المعصراوي — رواية شعبة عن عاصم",
+ "files": 443,
+ "ayahs": 434,
+ "basmalah_files": 9,
+ "encoding": {
+  "bitrate": "64k",
+  "sample_rate": 22050,
+  "channels": 2,
+  "target_lufs": -19.0,
+  "tp_max_dbtp": -7.08,
+  "clipped_samples": 0
+ },
+ "gates_per_surah": {
+  "047": {
+   "files": 39,
+   "expected": 39,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 828.709,
+   "master_span_s": 828.709,
+   "delta_s": 0.0,
+   "clip": 0,
+   "lufs": [
+    -19.02,
+    -18.98
+   ],
+   "tp_max": -7.63
+  },
+  "048": {
+   "files": 30,
+   "expected": 30,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 697.756,
+   "master_span_s": 697.757,
+   "delta_s": -0.001,
+   "clip": 0,
+   "lufs": [
+    -19.02,
+    -18.98
+   ],
+   "tp_max": -7.11
+  },
+  "049": {
+   "files": 19,
+   "expected": 19,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 502.256,
+   "master_span_s": 502.255,
+   "delta_s": 0.001,
+   "clip": 0,
+   "lufs": [
+    -19.02,
+    -18.98
+   ],
+   "tp_max": -7.91
+  },
+  "050": {
+   "files": 46,
+   "expected": 46,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 517.128,
+   "master_span_s": 517.129,
+   "delta_s": -0.001,
+   "clip": 0,
+   "lufs": [
+    -19.02,
+    -18.98
+   ],
+   "tp_max": -7.93
+  },
+  "051": {
+   "files": 61,
+   "expected": 61,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 512.68,
+   "master_span_s": 512.678,
+   "delta_s": 0.002,
+   "clip": 0,
+   "lufs": [
+    -19.05,
+    -18.97
+   ],
+   "tp_max": -8.63
+  },
+  "052": {
+   "files": 50,
+   "expected": 50,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 452.407,
+   "master_span_s": 452.407,
+   "delta_s": -0.0,
+   "clip": 0,
+   "lufs": [
+    -19.06,
+    -18.97
+   ],
+   "tp_max": -8.03
+  },
+  "053": {
+   "files": 63,
+   "expected": 63,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 446.366,
+   "master_span_s": 446.369,
+   "delta_s": -0.003,
+   "clip": 0,
+   "lufs": [
+    -19.06,
+    -18.97
+   ],
+   "tp_max": -8.38
+  },
+  "054": {
+   "files": 56,
+   "expected": 56,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 503.961,
+   "master_span_s": 503.962,
+   "delta_s": -0.001,
+   "clip": 0,
+   "lufs": [
+    -19.02,
+    -18.97
+   ],
+   "tp_max": -7.08
+  },
+  "055": {
+   "files": 79,
+   "expected": 79,
+   "keys_exact": true,
+   "basmalah": true,
+   "sum_files_s": 638.075,
+   "master_span_s": 638.073,
+   "delta_s": 0.002,
+   "clip": 0,
+   "lufs": [
+    -19.03,
+    -18.93
+   ],
+   "tp_max": -7.86
+  }
+ },
+ "verify": {
+  "pass": 324,
+  "asr_artifact": 82,
+  "asr_low_recall": 22,
+  "madd_boundary_fragment": 4,
+  "cut_defect_reviewed": 11,
+  "cut_defect_confirmed": 0
+ },
+ "cut_quality": {
+  "boundaries": 415,
+  "inside_pause_ge80ms": 404,
+  "continuous_madd": 11
+ },
+ "gapfill": {
+  "pages": {
+   "507": "5.24s gap refilled (047010/047011 boundary)",
+   "509": "2 words",
+   "515": "22 words (30s block at page start)",
+   "516": "8 words"
+  },
+  "recovered_words": 32
+ },
+ "boundaries": {
+  "055078_end_s_into_page534_decoded": 72.864,
+  "047000_start_s_into_page507": 0.0
+ },
+ "notes": "verify uses chunked ASR for files >26s; FAILs classified as ASR artifacts were reviewed individually (whisper splitting مما/منتصرين/يأيها and dropping هو/رسوله), no audio leakage across ayah boundaries."
+}
