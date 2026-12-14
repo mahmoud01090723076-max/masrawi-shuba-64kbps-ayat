@@ -180,5 +180,42 @@
   "6_zero_byte": "pass (0)"
  },
  "recall_rule": "recall>=0.8 and no neighbour-leak; fails classified asr_defect vs cut_defect",
- "madd_cuts": []
+ "madd_cuts": [],
+ "boundary_notes": [
+  {
+   "pair": "026227/027000",
+   "abs_s": 2187.102,
+   "page": 377,
+   "rel_s": 0.0,
+   "note": "continuous madd: last word of 026227 is held ~4.5 s with no pause; boundary set at the page 376/377 edge (page 377 starts at digital silence)."
+  },
+  {
+   "pair": "027093/028000",
+   "abs_s": 3950.69,
+   "note": "cut in a real pause before the basmalah of 028."
+  },
+  {
+   "pair": "028088/029000",
+   "page": 396,
+   "rel_s": 100.879,
+   "note": "official number agreed with line 029-033."
+  },
+  {
+   "pair": "025/026",
+   "page": 367,
+   "rel_s": 0.0,
+   "note": "surah 026 starts exactly at the start of page 367."
+  }
+ ],
+ "cut_method": "window b-0.15..b+0.45 (widened to +/-0.6, 1.2, 2.5 s if needed); quiet = below page median - 9 dB; nearest quiet run >= 80 ms to the boundary, centre; hop = 220/22050 s exactly.",
+ "dropped_ayah_repairs": {
+  "pages": [
+   389,
+   390,
+   391
+  ],
+  "words_recovered": 16,
+  "detail": "p390 gap 14.5 s -> ayah 028039 words; p391 gap 14.2 s -> ayah 028043 words; p389 gap 6.6 s -> 2 words. Only words from gaps > 6 s accepted; hallucinations rejected."
+ },
+ "page391": "first download was truncated (6.8 s of 215.27 s); re-fetched and re-transcribed."
 }
