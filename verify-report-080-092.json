@@ -1,0 +1,496 @@
+{
+ "pages": [
+  585,
+  586,
+  587,
+  588,
+  589,
+  590,
+  591,
+  592,
+  593,
+  594,
+  595,
+  596
+ ],
+ "total_master_s": 1898.893,
+ "files_total": 334,
+ "cut_rule": "acoustic pauses (quiet run >= 0.09 s at least 8 dB under the global speech p60), anchor = midpoint of the ASR word gap, longest quiet run within +-0.6 s, cut at its centre; continuous madd -> lowest-energy hop within +-0.25 s of the anchor, recorded per boundary; basmalah boundaries placed on the pauses around the 4 known basmalah words; forced cross-line cuts: 085022 end = 162.068 s into page 590, 092021 end = 58.500 s into page 596",
+ "cut_modes": {
+  "pause": 179,
+  "madd": 152,
+  "forced": 3,
+  "page_end": 0
+ },
+ "shared_page_cuts_s_from_page_start": {
+  "590": 162.068,
+  "596": 58.5
+ },
+ "surahs": [
+  {
+   "surah": "080",
+   "files": 43,
+   "files_expected": 43,
+   "count_ok": true,
+   "t0": 0.0,
+   "t1": 203.537,
+   "dur_master_span": 203.537,
+   "dur_sum_container": 203.542,
+   "gap_vs_next": 0.005,
+   "lufs_min": -19.04,
+   "lufs_max": -18.96,
+   "tp_max": -9.25,
+   "clipped_samples": 0,
+   "verify_ok": 40,
+   "verify_transcription_defect": 3,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "081",
+   "files": 30,
+   "files_expected": 30,
+   "count_ok": true,
+   "t0": 203.537,
+   "t1": 353.197,
+   "dur_master_span": 149.66,
+   "dur_sum_container": 149.664,
+   "gap_vs_next": 0.004,
+   "lufs_min": -19.04,
+   "lufs_max": -18.95,
+   "tp_max": -8.8,
+   "clipped_samples": 0,
+   "verify_ok": 25,
+   "verify_transcription_defect": 5,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "082",
+   "files": 20,
+   "files_expected": 20,
+   "count_ok": true,
+   "t0": 353.197,
+   "t1": 478.283,
+   "dur_master_span": 125.086,
+   "dur_sum_container": 125.087,
+   "gap_vs_next": 0.001,
+   "lufs_min": -19.03,
+   "lufs_max": -18.98,
+   "tp_max": -9.04,
+   "clipped_samples": 0,
+   "verify_ok": 19,
+   "verify_transcription_defect": 1,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "083",
+   "files": 37,
+   "files_expected": 37,
+   "count_ok": true,
+   "t0": 478.283,
+   "t1": 751.966,
+   "dur_master_span": 273.683,
+   "dur_sum_container": 273.683,
+   "gap_vs_next": 0.0,
+   "lufs_min": -19.04,
+   "lufs_max": -18.95,
+   "tp_max": -9.2,
+   "clipped_samples": 0,
+   "verify_ok": 36,
+   "verify_transcription_defect": 1,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "084",
+   "files": 26,
+   "files_expected": 26,
+   "count_ok": true,
+   "t0": 751.966,
+   "t1": 902.978,
+   "dur_master_span": 151.012,
+   "dur_sum_container": 151.012,
+   "gap_vs_next": 0.0,
+   "lufs_min": -19.05,
+   "lufs_max": -18.98,
+   "tp_max": -8.72,
+   "clipped_samples": 0,
+   "verify_ok": 24,
+   "verify_transcription_defect": 2,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "085",
+   "files": 23,
+   "files_expected": 23,
+   "count_ok": true,
+   "t0": 902.978,
+   "t1": 1055.221,
+   "dur_master_span": 152.243,
+   "dur_sum_container": 152.242,
+   "gap_vs_next": -0.001,
+   "lufs_min": -19.03,
+   "lufs_max": -18.97,
+   "tp_max": -9.69,
+   "clipped_samples": 0,
+   "verify_ok": 18,
+   "verify_transcription_defect": 5,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "086",
+   "files": 18,
+   "files_expected": 18,
+   "count_ok": true,
+   "t0": 1055.221,
+   "t1": 1139.63,
+   "dur_master_span": 84.409,
+   "dur_sum_container": 84.412,
+   "gap_vs_next": 0.003,
+   "lufs_min": -19.03,
+   "lufs_max": -18.97,
+   "tp_max": -8.75,
+   "clipped_samples": 0,
+   "verify_ok": 15,
+   "verify_transcription_defect": 3,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "087",
+   "files": 20,
+   "files_expected": 20,
+   "count_ok": true,
+   "t0": 1139.63,
+   "t1": 1235.901,
+   "dur_master_span": 96.271,
+   "dur_sum_container": 96.273,
+   "gap_vs_next": 0.002,
+   "lufs_min": -19.02,
+   "lufs_max": -18.98,
+   "tp_max": -7.74,
+   "clipped_samples": 0,
+   "verify_ok": 19,
+   "verify_transcription_defect": 1,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "088",
+   "files": 27,
+   "files_expected": 27,
+   "count_ok": true,
+   "t0": 1235.901,
+   "t1": 1360.668,
+   "dur_master_span": 124.767,
+   "dur_sum_container": 124.769,
+   "gap_vs_next": 0.002,
+   "lufs_min": -19.05,
+   "lufs_max": -18.97,
+   "tp_max": -8.37,
+   "clipped_samples": 0,
+   "verify_ok": 26,
+   "verify_transcription_defect": 1,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "089",
+   "files": 31,
+   "files_expected": 31,
+   "count_ok": true,
+   "t0": 1360.668,
+   "t1": 1548.112,
+   "dur_master_span": 187.444,
+   "dur_sum_container": 187.448,
+   "gap_vs_next": 0.004,
+   "lufs_min": -19.03,
+   "lufs_max": -18.97,
+   "tp_max": -8.51,
+   "clipped_samples": 0,
+   "verify_ok": 26,
+   "verify_transcription_defect": 5,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "090",
+   "files": 21,
+   "files_expected": 21,
+   "count_ok": true,
+   "t0": 1548.112,
+   "t1": 1654.096,
+   "dur_master_span": 105.984,
+   "dur_sum_container": 105.985,
+   "gap_vs_next": 0.001,
+   "lufs_min": -19.02,
+   "lufs_max": -18.96,
+   "tp_max": -9.45,
+   "clipped_samples": 0,
+   "verify_ok": 21,
+   "verify_transcription_defect": 0,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "091",
+   "files": 16,
+   "files_expected": 16,
+   "count_ok": true,
+   "t0": 1654.096,
+   "t1": 1730.881,
+   "dur_master_span": 76.785,
+   "dur_sum_container": 76.788,
+   "gap_vs_next": 0.003,
+   "lufs_min": -19.03,
+   "lufs_max": -18.97,
+   "tp_max": -8.65,
+   "clipped_samples": 0,
+   "verify_ok": 15,
+   "verify_transcription_defect": 1,
+   "verify_cut_defect": 0
+  },
+  {
+   "surah": "092",
+   "files": 22,
+   "files_expected": 22,
+   "count_ok": true,
+   "t0": 1730.881,
+   "t1": 1830.229,
+   "dur_master_span": 99.348,
+   "dur_sum_container": 99.35,
+   "gap_vs_next": 0.002,
+   "lufs_min": -19.04,
+   "lufs_max": -18.97,
+   "tp_max": -6.54,
+   "clipped_samples": 0,
+   "verify_ok": 21,
+   "verify_transcription_defect": 1,
+   "verify_cut_defect": 0
+  }
+ ],
+ "verification": {
+  "method": "per-file ASR (faster-whisper small, beam 5; files > 30 s in two halves), recall >= 0.8 vs the Shu'bah text, leak check of extra words against the previous ayah tail / next ayah head",
+  "files": 334,
+  "ok": 305,
+  "transcription_defect": 29,
+  "cut_defect": 0,
+  "transcription_defects": [
+   {
+    "key": "084014",
+    "recall": 0.6,
+    "expected_words": 5,
+    "asr_extras": [
+     "الذي"
+    ]
+   },
+   {
+    "key": "084022",
+    "recall": 0.75,
+    "expected_words": 4,
+    "asr_extras": []
+   },
+   {
+    "key": "089003",
+    "recall": 0.0,
+    "expected_words": 2,
+    "asr_extras": [
+     "وشفري",
+     "ونوط"
+    ]
+   },
+   {
+    "key": "089007",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": []
+   },
+   {
+    "key": "089027",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "لا",
+     "ان",
+     "يتوي"
+    ]
+   },
+   {
+    "key": "089029",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "ربا"
+    ]
+   },
+   {
+    "key": "089010",
+    "recall": 0.333,
+    "expected_words": 3,
+    "asr_extras": [
+     "وفي",
+     "العونذ"
+    ]
+   },
+   {
+    "key": "086005",
+    "recall": 0.75,
+    "expected_words": 4,
+    "asr_extras": [
+     "من"
+    ]
+   },
+   {
+    "key": "086009",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": []
+   },
+   {
+    "key": "086012",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": []
+   },
+   {
+    "key": "080005",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "ستونا"
+    ]
+   },
+   {
+    "key": "080018",
+    "recall": 0.75,
+    "expected_words": 4,
+    "asr_extras": []
+   },
+   {
+    "key": "080042",
+    "recall": 0.5,
+    "expected_words": 4,
+    "asr_extras": [
+     "هولا",
+     "كون"
+    ]
+   },
+   {
+    "key": "083021",
+    "recall": 0.5,
+    "expected_words": 2,
+    "asr_extras": [
+     "يشعلوا"
+    ]
+   },
+   {
+    "key": "081005",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "وحوش",
+     "رد"
+    ]
+   },
+   {
+    "key": "081009",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "من"
+    ]
+   },
+   {
+    "key": "081012",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "صوره"
+    ]
+   },
+   {
+    "key": "081017",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "عصاص"
+    ]
+   },
+   {
+    "key": "081021",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "سن"
+    ]
+   },
+   {
+    "key": "082011",
+    "recall": 0.5,
+    "expected_words": 2,
+    "asr_extras": [
+     "تري",
+     "من"
+    ]
+   },
+   {
+    "key": "087003",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "فهذا"
+    ]
+   },
+   {
+    "key": "088022",
+    "recall": 0.333,
+    "expected_words": 3,
+    "asr_extras": [
+     "لا",
+     "بسيطل"
+    ]
+   },
+   {
+    "key": "085005",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": []
+   },
+   {
+    "key": "085006",
+    "recall": 0.5,
+    "expected_words": 4,
+    "asr_extras": [
+     "قروج"
+    ]
+   },
+   {
+    "key": "085015",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": []
+   },
+   {
+    "key": "085016",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": []
+   },
+   {
+    "key": "085021",
+    "recall": 0.75,
+    "expected_words": 4,
+    "asr_extras": []
+   },
+   {
+    "key": "092007",
+    "recall": 0.5,
+    "expected_words": 2,
+    "asr_extras": [
+     "بسروا"
+    ]
+   },
+   {
+    "key": "091012",
+    "recall": 0.667,
+    "expected_words": 3,
+    "asr_extras": [
+     "بعت"
+    ]
+   }
+  ]
+ }
+}
