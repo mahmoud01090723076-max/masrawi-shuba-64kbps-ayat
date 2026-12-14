@@ -1,0 +1,292 @@
+{
+ "pages": [
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150
+ ],
+ "total_master_s": 8566.544,
+ "files_total": 287,
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window, recorded per boundary; basmalah words detected on the ASR stream and excluded from the DP; unit extents from matched words only; hop = 220/22050 s (not 0.01); no page-tail trimming",
+ "cut_modes": {
+  "pause": 245,
+  "madd": 41,
+  "forced": 1,
+  "page_end": 0
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "005016",
+   856.251
+  ],
+  [
+   "005060",
+   2368.629
+  ],
+  [
+   "005061",
+   2406.354
+  ],
+  [
+   "005062",
+   2425.371
+  ],
+  [
+   "005063",
+   2442.232
+  ],
+  [
+   "005080",
+   2931.004
+  ],
+  [
+   "005101",
+   3545.092
+  ],
+  [
+   "005102",
+   3575.583
+  ],
+  [
+   "005117",
+   4110.137
+  ],
+  [
+   "005120",
+   4199.693
+  ],
+  [
+   "006012",
+   4445.268
+  ],
+  [
+   "006015",
+   4516.626
+  ],
+  [
+   "006017",
+   4539.684
+  ],
+  [
+   "006018",
+   4561.344
+  ],
+  [
+   "006020",
+   4624.189
+  ],
+  [
+   "006021",
+   4646.459
+  ],
+  [
+   "006024",
+   4691.157
+  ],
+  [
+   "006027",
+   4759.312
+  ],
+  [
+   "006028",
+   4777.858
+  ],
+  [
+   "006029",
+   4794.59
+  ],
+  [
+   "006031",
+   4828.094
+  ],
+  [
+   "006032",
+   4861.967
+  ],
+  [
+   "006034",
+   4902.854
+  ],
+  [
+   "006038",
+   5004.321
+  ],
+  [
+   "006046",
+   5168.56
+  ],
+  [
+   "006062",
+   5550.24
+  ],
+  [
+   "006063",
+   5564.996
+  ],
+  [
+   "006078",
+   5938.337
+  ],
+  [
+   "006087",
+   6178.864
+  ],
+  [
+   "006088",
+   6200.335
+  ],
+  [
+   "006096",
+   6516.949
+  ],
+  [
+   "006097",
+   6534.24
+  ],
+  [
+   "006099",
+   6578.729
+  ],
+  [
+   "006107",
+   6798.023
+  ],
+  [
+   "006126",
+   7330.236
+  ],
+  [
+   "006130",
+   7411.421
+  ],
+  [
+   "006134",
+   7499.77
+  ],
+  [
+   "006145",
+   7857.304
+  ],
+  [
+   "006148",
+   7960.312
+  ],
+  [
+   "006151",
+   8061.393
+  ],
+  [
+   "006160",
+   8404.595
+  ]
+ ],
+ "forced_boundaries_abs_s": [
+  [
+   "005000",
+   69.555
+  ]
+ ],
+ "shared_page_cuts_s_from_page_start": {
+  "106": {
+   "004176_end / 005000_start": 69.555
+  }
+ },
+ "surahs": {
+  "005": {
+   "name_ar": "المَائدة",
+   "ayahs": 120,
+   "files": 121,
+   "sum_dur_s": 4145.907,
+   "span_s": 4145.904,
+   "first": "005000",
+   "last": "005120"
+  },
+  "006": {
+   "name_ar": "الأنعَام",
+   "ayahs": 165,
+   "files": 166,
+   "sum_dur_s": 4351.084,
+   "span_s": 4351.085,
+   "first": "006000",
+   "last": "006165"
+  }
+ },
+ "verification": {
+  "files_verified": 287,
+  "pass": 277,
+  "fail": 10,
+  "fail_keys": [
+   "005005",
+   "005012",
+   "005044",
+   "005046",
+   "005094",
+   "005117",
+   "006084",
+   "006090",
+   "006091",
+   "006114"
+  ],
+  "fail_classification": "all 10 are transcription-side recall shortfalls (missing words in the middle of the file, or the >30 s split transcription dropping the tail); head and tail re-transcription of every FAIL matches the ayah's first and last 8 words -> 0 cut defects",
+  "level_failures": 0,
+  "zero_byte_files": 0,
+  "contiguity_mismatches": 0,
+  "gap_recovery": {
+   "missing_expected_words_found": 163,
+   "ayahs_recovered": [
+    "005017",
+    "006105",
+    "006106",
+    "006121",
+    "006122",
+    "006148",
+    "006158"
+   ],
+   "coverage_after": {
+    "005": 0.986,
+    "006": 0.977
+   }
+  }
+ }
+}
