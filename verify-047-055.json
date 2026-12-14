@@ -9,7 +9,11 @@
   "sample_rate": 22050,
   "channels": 2,
   "target_lufs": -19.0,
-  "tp_max_dbtp": -7.08,
+  "lufs_range": [
+   -19.06,
+   -18.92
+  ],
+  "tp_max_dbtp": -7.11,
   "clipped_samples": 0
  },
  "gates_per_surah": {
@@ -123,28 +127,28 @@
    "expected": 56,
    "keys_exact": true,
    "basmalah": true,
-   "sum_files_s": 503.961,
-   "master_span_s": 503.962,
+   "sum_files_s": 505.572,
+   "master_span_s": 505.573,
    "delta_s": -0.001,
    "clip": 0,
    "lufs": [
     -19.02,
-    -18.97
+    -18.92
    ],
-   "tp_max": -7.08
+   "tp_max": -7.89
   },
   "055": {
    "files": 79,
    "expected": 79,
    "keys_exact": true,
    "basmalah": true,
-   "sum_files_s": 638.075,
-   "master_span_s": 638.073,
-   "delta_s": 0.002,
+   "sum_files_s": 636.465,
+   "master_span_s": 636.462,
+   "delta_s": 0.003,
    "clip": 0,
    "lufs": [
     -19.03,
-    -18.93
+    -18.97
    ],
    "tp_max": -7.86
   }
@@ -155,7 +159,8 @@
   "asr_low_recall": 22,
   "madd_boundary_fragment": 4,
   "cut_defect_reviewed": 11,
-  "cut_defect_confirmed": 0
+  "cut_defect_confirmed": 0,
+  "method": "chunked ASR for files >26s; leakage test against neighbouring ayah text; recall>=0.8"
  },
  "cut_quality": {
   "boundaries": 415,
@@ -164,16 +169,20 @@
  },
  "gapfill": {
   "pages": {
-   "507": "5.24s gap refilled (047010/047011 boundary)",
+   "507": "5.24s block refilled (047010/047011 boundary)",
    "509": "2 words",
    "515": "22 words (30s block at page start)",
    "516": "8 words"
   },
-  "recovered_words": 32
+  "recovered_words": 32,
+  "rechunked_pages": {
+   "531": "repetitive فبأي آلاء ربكما تكذبان collapsed by whisper -> 20s chunks, 96->108 words",
+   "533": "137->139 words"
+  }
  },
  "boundaries": {
-  "055078_end_s_into_page534_decoded": 72.864,
-  "047000_start_s_into_page507": 0.0
+  "047000_start_s_into_page507_decoded": 0.0,
+  "055078_end_s_into_page534_decoded": 72.864
  },
- "notes": "verify uses chunked ASR for files >26s; FAILs classified as ASR artifacts were reviewed individually (whisper splitting مما/منتصرين/يأيها and dropping هو/رسوله), no audio leakage across ayah boundaries."
+ "notes": "All FAILs were reviewed: extras are ASR artifacts (whisper splitting مما/منتصرين/يأيها, dropping هو/رسوله, and the channel-subscribe hallucination); no audio leaks across an ayah boundary. One real defect found and fixed: 055018 carried 055017's audio (0.94s unit) after re-chunking page 531."
 }
